@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "app.py": {
+      "includeFiles": "{produtos.txt,usuarios.txt,frontEnd/dist/**,frontEnd/public/static/**}"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/app.py"
+    }
+  ]
+}
